@@ -1,0 +1,6 @@
+{
+  "name": "Oman Trails – دروب عُمان",
+  "description": "Discover the Sultanate of Oman's natural wonders, cultural heritage, forts, wadis, and interactive maps with full Arabic/English bilingual support and inclusive accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
